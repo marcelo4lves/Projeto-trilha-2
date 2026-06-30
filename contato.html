@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/responsive.css">
+    <title>Universidade esotérica</title>
+</head>
+<body>
+    <!--Cabeçalho-->
+    <header>
+    <!-- Menu de navegação-->
+        <nav>
+            
+                <img src="images/logo_universidade_esoterica.png" title="Universidade Esóterica" alt="Logo - Universidade esotérica" >
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="cursos.html">Cursos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            
+        </nav>
+    </header>
+<!--Seção principal-->
+<main>
+  <section>
+  <img src="images/tarot.jpg" alt="Tarô" title="Tarô">
+</section>
+
+<!--Seção de contato-->
+<section>
+  <h2>Entre em contato</h2>
+  <form action="" method="">
+
+    <!-- Nome completo  -->
+    <div class="campo">
+        <label for="nome">Nome completo:</label>
+        <input type="text" id="nome" name="nome" required>
+    </div>
+
+    <!-- Email  -->
+     <div class="campo">
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+     </div>
+
+    <!-- Telefone  -->
+    <div class="campo">
+      <label for="telefone">Telefone:</label>
+      <input type="tel" id="telefone" name="telefone"> 
+     </div>
+
+    <!-- Assunto  -->
+    <div class="campo">
+      <label for="assunto">Assunto:</label>
+      <select id="assunto" name="assunto">
+        <option value="duvida">Dúvida</option>
+        <option value="matricula">Matrícula</option>
+        <option value="outros">Outros</option>
+      </select>
+    </div>
+    
+
+    <!-- mensagem -->
+       <div class="campo">
+           <label for="mensagem">Mensagem:</label>
+          <textarea id="mensagem" name="mensagem" minlength="20" required></textarea>
+     </div>
+
+
+    <!-- Checkbox para política de privacidade  -->
+    <div class="campo">
+       <input type="checkbox" id="privacidade" name="privacidade" required>
+        <label for="privacidade">Aceito a política de privacidade</label>
+     </div>
+   
+    <!-- Botões -->
+     <div class="campo">
+      <button type="submit">Enviar</button>
+      <button type="reset">Limpar</button>
+     </div>
+
+  </form>
+</section>
+</main>
+
+
+
+
+    <footer>
+        <div class="footer-content">
+            <img src="images/logo_universidade_esoterica.png" alt="logo universidade esotérica">
+            <p>Universidade Esotérica</p>
+        </div>
+        
+    </footer>
+
+</body>
+</html>
